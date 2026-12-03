@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Đàm Khánh Chi</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Thư viện html2pdf.js để xuất trang web thành PDF -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <style>
+        .hero { display: flex; align-items: center; gap: 50px; margin: 60px 0; }
+        .hero-text { flex: 1.2; }
+        .badge { display: inline-block; padding: 8px 20px; background: white; color: var(--primary); font-weight: 700; border-radius: 30px; font-size: 0.9rem; margin-bottom: 25px; box-shadow: var(--shadow); }
+        .hero h1 { font-size: 3.8rem; line-height: 1.1; margin-bottom: 20px; color: #1a202c; }
+        .hero h1 span { background: linear-gradient(120deg, var(--primary) 0%, var(--secondary) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hero p { font-size: 1.15rem; color: var(--text-light); margin-bottom: 35px; }
+        .hero-image { flex: 0.8; display: flex; justify-content: center; position: relative; }
+        .hero-image::before { content: ''; position: absolute; width: 100%; height: 100%; background: var(--secondary); border-radius: 40px; transform: rotate(-6deg); z-index: -1; }
+        .hero-image img { width: 100%; max-width: 350px; border-radius: 40px; border: 6px solid white; box-shadow: var(--shadow); transition: 0.4s; object-fit: cover; aspect-ratio: 1/1; }
+        .hero-image img:hover { transform: scale(1.02) rotate(2deg); }
+        .btn-group { display: flex; gap: 15px; flex-wrap: wrap; }
+        @media (max-width: 768px) { .hero { flex-direction: column-reverse; text-align: center; gap: 40px; } .hero h1 { font-size: 2.8rem; } .btn-group { justify-content: center; } }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Đàm Khánh Chi</a>
+            <div class="nav-links">
+                <a href="index.html" class="active">Giới thiệu</a>
+                <a href="projects.html">Dự án</a>
+                <a href="contact.html">Liên hệ</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <span class="badge">✨ Portfolio Công nghệ số & AI</span>
+                <h1>Xin chào, mình là <br><span>Đàm Khánh Chi</span></h1>
+                <p>Sinh viên năm 2, Trường Đại học Luật - ĐHQGHN. Yêu thích khám phá công nghệ và ứng dụng Trí tuệ nhân tạo vào lĩnh vực pháp lý.</p>
+                <div class="btn-group">
+                    <a href="projects.html" class="btn btn-primary">Xem 6 Bài tập</a>
+                    <button onclick="generatePDF()" class="btn btn-outline">📥 Tải Toàn bộ Bài tập (PDF)</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="anhDKC.jpg" alt="Đàm Khánh Chi">
+            </div>
+        </section>
+
+        <h2 style="font-size: 2rem; margin-bottom: 20px; color: #1a202c;">Thông tin cá nhân</h2>
+        <div class="card" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;">
+            <div><strong>Họ và tên:</strong> Đàm Khánh Chi</div>
+            <div><strong>Mã sinh viên:</strong> 25061074</div>
+            <div><strong>Lớp học phần:</strong> K70A4</div>
+            <div><strong>Trường:</strong> Đại học Luật - ĐHQGHN</div>
+        </div>
+
+        <h2 style="font-size: 2rem; margin: 40px 0 20px; color: #1a202c;">Sở thích &amp; Kỹ năng</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px;">
+            <div class="card">
+                <h3 style="color: var(--primary); margin-bottom: 12px; font-size: 1.2rem;">📚 Học thuật</h3>
+                <ul style="list-style: none; padding: 0; color: #4a5568;">
+                    <li style="margin-bottom: 8px;">• Nghiên cứu pháp luật dân sự và thừa kế</li>
+                    <li style="margin-bottom: 8px;">• Ứng dụng AI trong phân tích văn bản pháp lý</li>
+                    <li style="margin-bottom: 8px;">• Viết prompt hiệu quả cho tác vụ học tập</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3 style="color: var(--secondary); margin-bottom: 12px; font-size: 1.2rem;">💻 Công nghệ</h3>
+                <ul style="list-style: none; padding: 0; color: #4a5568;">
+                    <li style="margin-bottom: 8px;">• Thiết kế Infographic với Canva AI, DALL-E</li>
+                    <li style="margin-bottom: 8px;">• Sử dụng công cụ hợp tác trực tuyến (ClickUp, Google Docs)</li>
+                    <li style="margin-bottom: 8px;">• Quản lý tệp tin và tổ chức dữ liệu số</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3 style="color: var(--accent); margin-bottom: 12px; font-size: 1.2rem;">🎨 Đời sống</h3>
+                <ul style="list-style: none; padding: 0; color: #4a5568;">
+                    <li style="margin-bottom: 8px;">• Đọc sách về tâm lý học và phát triển bản thân</li>
+                    <li style="margin-bottom: 8px;">• Khám phá xu hướng công nghệ mới</li>
+                    <li style="margin-bottom: 8px;">• Tham gia hoạt động nhóm và dự án cộng đồng</li>
+                </ul>
+            </div>
+        </div>
+
+        <h2 style="font-size: 2rem; margin: 40px 0 20px; color: #1a202c;">Định hướng phát triển</h2>
+        <div class="card" style="border-left: 5px solid var(--primary);">
+            <p style="color: #4a5568; font-size: 1.05rem; line-height: 1.8;">
+                Với nền tảng kiến thức pháp luật vững chắc kết hợp cùng kỹ năng ứng dụng công nghệ số và trí tuệ nhân tạo, 
+                em định hướng trở thành một chuyên gia pháp lý am hiểu công nghệ (Legal Tech), góp phần hiện đại hóa 
+                ngành luật tại Việt Nam. Em tin rằng sự giao thoa giữa pháp luật và công nghệ sẽ mở ra những cơ hội 
+                mới trong việc bảo vệ quyền lợi người dân trên không gian mạng.
+            </p>
+        </div>
+    </main>
+
+    <script>
+        function generatePDF() {
+            const element = document.body;
+            const opt = {
+                margin:       0.5,
+                filename:     'Portfolio_DamKhanhChi.pdf',
+                image:        { type: 'jpeg', quality: 0.98 },
+                html2canvas:  { scale: 2, useCORS: true },
+                jsPDF:        { unit: 'in', format: 'letter', orientation: 'portrait' }
+            };
+            // Ẩn nút tải và header khi xuất PDF để trông gọn hơn (tuỳ chọn)
+            const btn = document.querySelector('button[onclick="generatePDF()"]');
+            const header = document.querySelector('header');
+            if(btn) btn.style.display = 'none';
+            // Nếu muốn giữ header thì bỏ dòng dưới
+            // if(header) header.style.display = 'none'; 
+            
+            html2pdf().set(opt).from(element).save().then(() => {
+                if(btn) btn.style.display = 'inline-flex';
+                // if(header) header.style.display = 'flex';
+            });
+        }
+    </script>
+</body>
+</html>

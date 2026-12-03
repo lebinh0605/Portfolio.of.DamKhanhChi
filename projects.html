@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dự án | Đàm Khánh Chi</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .grid-projects { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 30px; margin-top: 40px; }
+        .project-card { display: flex; flex-direction: column; }
+        .project-tag { display: inline-block; padding: 6px 14px; background: #e0f2fe; color: #0284c7; font-weight: 700; font-size: 0.8rem; border-radius: 20px; margin-bottom: 15px; align-self: flex-start; }
+        .project-card h3 { font-size: 1.3rem; margin-bottom: 15px; color: #1a202c; flex-grow: 1; }
+        .project-card p { color: var(--text-light); margin-bottom: 25px; font-size: 0.95rem; }
+        .card-actions { display: flex; gap: 10px; margin-top: auto; }
+        .card-actions .btn { padding: 10px 15px; font-size: 0.9rem; flex: 1; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Đàm Khánh Chi</a>
+            <div class="nav-links">
+                <a href="index.html">Giới thiệu</a>
+                <a href="projects.html" class="active">Dự án</a>
+                <a href="contact.html">Liên hệ</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <h1 style="font-size: 2.5rem; text-align: center; margin-bottom: 10px;">Danh sách bài tập</h1>
+        <p style="text-align: center; color: var(--text-light);">Tổng hợp 6 bài thực hành môn Nhập môn Công nghệ số và AI</p>
+
+        <div class="grid-projects">
+            <div class="card project-card">
+                <span class="project-tag">Bài 1 · Máy tính</span>
+                <h3>Thao tác cơ bản với tệp tin và thư mục</h3>
+                <p>Thực hành 10 bước quản lý tệp tin trên Windows: tạo, đổi tên, sao chép, di chuyển và khôi phục.</p>
+                <div class="card-actions">
+                    <a href="bai-1.html" class="btn btn-primary">Chi tiết</a>
+                    <a href="assets/files/bai-1.docx" class="btn btn-outline" download>Tải DOCX</a>
+                </div>
+            </div>
+            <div class="card project-card">
+                <span class="project-tag">Bài 2 · Khai thác dữ liệu</span>
+                <h3>Tìm kiếm và đánh giá thông tin học thuật</h3>
+                <p>Nghiên cứu chủ đề thừa kế không phụ thuộc di chúc. Đánh giá độ tin cậy của 12 nguồn tài liệu.</p>
+                <div class="card-actions">
+                    <a href="bai-2.html" class="btn btn-primary">Chi tiết</a>
+                    <a href="assets/files/bai-2.docx" class="btn btn-outline" download>Tải DOCX</a>
+                </div>
+            </div>
+            <div class="card project-card">
+                <span class="project-tag">Bài 3 · Trí tuệ nhân tạo</span>
+                <h3>Viết prompt hiệu quả cho tác vụ học tập</h3>
+                <p>So sánh prompt cơ bản, cải tiến và nâng cao qua 3 tác vụ: Tóm tắt, giải thích khái niệm và tạo câu hỏi.</p>
+                <div class="card-actions">
+                    <a href="bai-3.html" class="btn btn-primary">Chi tiết</a>
+                    <a href="assets/files/bai-3.docx" class="btn btn-outline" download>Tải DOCX</a>
+                </div>
+            </div>
+            <div class="card project-card">
+                <span class="project-tag">Bài 4 · Hợp tác trực tuyến</span>
+                <h3>Sử dụng công cụ hợp tác cho dự án nhóm</h3>
+                <p>Ứng dụng ClickUp, Google Drive, Google Docs và Zalo để quản lý dự án cẩm nang pháp lý.</p>
+                <div class="card-actions">
+                    <a href="bai-4.html" class="btn btn-primary">Chi tiết</a>
+                    <a href="assets/files/bai-4.pdf" class="btn btn-outline" download>Tải PDF</a>
+                </div>
+            </div>
+            <div class="card project-card">
+                <span class="project-tag">Bài 5 · Sáng tạo số</span>
+                <h3>Thiết kế Infographic bảo vệ dữ liệu cá nhân</h3>
+                <p>Kết hợp sức mạnh của Google Gemini, DALL-E và Canva AI để tạo ấn phẩm truyền thông pháp luật.</p>
+                <div class="card-actions">
+                    <a href="bai-5.html" class="btn btn-primary">Chi tiết</a>
+                    <a href="assets/files/bai-5.pdf" class="btn btn-outline" download>Tải PDF</a>
+                </div>
+            </div>
+            <div class="card project-card">
+                <span class="project-tag">Bài 6 · AI Đánh giá</span>
+                <h3>Ứng dụng Trí tuệ nhân tạo trong Đánh giá và Phản hồi Học tập</h3>
+                <p>Sử dụng AI để tạo đề thi tự động, chấm bài, phản hồi cá nhân hóa và phân tích dữ liệu học tập.</p>
+                <div class="card-actions">
+                    <a href="bai-6.html" class="btn btn-primary">Chi tiết</a>
+                    <a href="assets/files/bai-6.docx" class="btn btn-outline" download>Tải DOCX</a>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <title>Bài 4 | Công cụ hợp tác trực tuyến</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Ảnh chụp màn hình máy tính (png) giữ nguyên kích thước lớn, tối đa 100% chiều rộng container */
+        .content .img-container img[src$=".png"] {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        /* Ảnh chụp điện thoại (jpeg) thu nhỏ lại cho gọn */
+        .content .img-container img[src$=".jpeg"], 
+        .content .img-container img[src$=".jpg"] {
+            max-width: 300px;
+            width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Đàm Khánh Chi</a>
+            <div class="nav-links">
+                <a href="index.html">Giới thiệu</a>
+                <a href="projects.html">Dự án</a>
+                <a href="contact.html">Liên hệ</a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <a href="projects.html" class="back-btn">← Quay lại danh sách</a>
+        <div class="card article-card">
+            <h1 class="article-title">Bài 4: Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm</h1>
+            <div class="meta">Dự án: Cẩm nang Pháp lý về Bảo vệ Dữ liệu Cá nhân trên Không gian mạng dành cho Sinh viên</div>
+            
+            <div class="content">
+                <h2>1. Bối cảnh dự án và thiết lập hệ sinh thái công cụ hợp tác</h2>
+                <p>Trong nhóm thực hiện, tôi đảm nhận vai trò điều phối tiến độ tổng thể, tổ chức cấu trúc lưu trữ tài nguyên dùng chung và trực tiếp biên soạn chuyên đề về quyền của chủ thể dữ liệu cùng chế tài xử lý vi phạm. Để bảo đảm sự phối hợp nhịp nhàng giữa các thành viên làm việc từ xa, tôi đã chủ động thiết lập và vận hành đồng bộ 04 công cụ hợp tác trực tuyến:</p>
+                
+                <div class="table-responsive">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Nhóm chức năng</th>
+                                <th>Công cụ</th>
+                                <th>Mục đích ứng dụng</th>
+                                <th>Phạm vi đóng góp cá nhân</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Quản lý dự án</td><td>ClickUp</td><td>Lập kế hoạch công việc, gắn nhãn phân loại, thiết lập thời hạn.</td><td>Khởi tạo không gian làm việc, phân bổ 15 đầu việc chi tiết, rà soát tiến độ 04 lần/tuần.</td></tr>
+                            <tr><td>Lưu trữ và chia sẻ</td><td>Google Drive</td><td>Xây dựng cây thư mục phân cấp, lưu trữ tập trung tài liệu.</td><td>Thiết lập thủ công cấu trúc thư mục nhiều cấp, chuẩn hóa 100% tên tệp.</td></tr>
+                            <tr><td>Soạn thảo cộng tác</td><td>Google Docs</td><td>Biên soạn nội dung Cẩm nang pháp lý đồng thời.</td><td>Biên soạn nội dung chuyên đề pháp lý, kiểm duyệt trích dẫn điều khoản luật.</td></tr>
+                            <tr><td>Giao tiếp nhóm</td><td>Zalo</td><td>Trao đổi thông tin tức thời, đôn đốc thời hạn.</td><td>Chủ động điều phối thảo luận với tần suất trên 12 lượt tương tác/tuần.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2>2. Thiết lập và tối ưu hóa không gian quản lý dự án trên ClickUp</h2>
+                <p>Tôi đã khởi tạo một không gian làm việc tập trung duy nhất mang tên "Dự án Pháp luật Số - Bảo vệ Dữ liệu Cá nhân". Toàn bộ khối lượng công việc của tuần dự án được chia thành 03 danh sách (List) tương ứng với 03 giai đoạn triển khai:</p>
+                <ul>
+                    <li>Giai đoạn 1: Khởi tạo và Nghiên cứu Pháp lý.</li>
+                    <li>Giai đoạn 2: Biên soạn và Thiết kế Ấn phẩm.</li>
+                    <li>Giai đoạn 3: Rà soát, Truyền thông và Nghiệm thu.</li>
+                </ul>
+                <p>Tổng cộng 15 nhiệm vụ (Task) cụ thể đã được thiết lập và phân bổ đồng đều vào cả 03 giai đoạn. Tôi đã áp dụng hệ thống nhãn phân loại (Tags) theo chuyên môn gồm #PhapLy, #SoanThao, #ThietKe, #KiemDuyet, #DieuPhoi kết hợp với các mức độ ưu tiên (Urgent, High, Normal).</p>
+
+                <h2>3. Hình ảnh minh họa quá trình thực hiện</h2>
+                <div class="img-container">
+                    <img src="assets/img/bai4_h1.png" alt="Minh họa 1">
+                    <p class="img-caption">Hình 1: Giao diện quản lý dự án</p>
+                </div>
+                <div class="img-container">
+                    <img src="assets/img/bai4_h2.png" alt="Minh họa 2">
+                    <p class="img-caption">Hình 2: Thiết lập công việc</p>
+                </div>
+                <div class="img-container">
+                    <img src="assets/img/bai4_h3.png" alt="Minh họa 3">
+                    <p class="img-caption">Hình 3: Phân chia giai đoạn</p>
+                </div>
+                <div class="img-container">
+                    <img src="assets/img/bai4_h4.png" alt="Minh họa 4">
+                    <p class="img-caption">Hình 4: Theo dõi tiến độ</p>
+                </div>
+                <div class="img-container">
+                    <img src="assets/img/bai4_h5.png" alt="Minh họa 5">
+                    <p class="img-caption">Hình 5: Lưu trữ tài liệu</p>
+                </div>
+                <div class="img-container">
+                    <img src="assets/img/bai4_h6.png" alt="Minh họa 6">
+                    <p class="img-caption">Hình 6: Soạn thảo cộng tác</p>
+                </div>
+                <div class="img-container">
+                    <img src="assets/img/bai4_h7.png" alt="Minh họa 7">
+                    <p class="img-caption">Hình 7: Trao đổi nhóm</p>
+                </div>
+                <div class="img-container">
+                    <img src="assets/img/bai4_h8.png" alt="Minh họa 8">
+                    <p class="img-caption">Hình 8: Báo cáo tổng kết</p>
+                </div>
+                <div class="img-container">
+                    <img src="assets/img/bai4_h9.jpeg" alt="Minh họa 9">
+                    <p class="img-caption">Hình 9: Sản phẩm hoàn thiện</p>
+                </div>
+                <div class="img-container">
+                    <img src="assets/img/bai4_h10.jpeg" alt="Minh họa 10">
+                    <p class="img-caption">Hình 10: Đánh giá dự án</p>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

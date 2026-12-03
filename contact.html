@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên hệ | Đàm Khánh Chi</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; margin-top: 30px; }
+        .contact-card { text-align: center; padding: 40px 20px; text-decoration: none; color: inherit; }
+        .contact-icon { font-size: 3rem; margin-bottom: 15px; }
+        .contact-card h3 { font-size: 1.4rem; margin-bottom: 10px; color: var(--text-main); }
+        .contact-card p { color: var(--text-light); margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Đàm Khánh Chi</a>
+            <div class="nav-links">
+                <a href="index.html">Giới thiệu</a>
+                <a href="projects.html">Dự án</a>
+                <a href="contact.html" class="active">Liên hệ</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <h1 style="text-align: center; font-size: 2.5rem; margin-bottom: 10px;">Liên hệ</h1>
+        <p style="text-align: center; color: var(--text-light);">Rất vui được trò chuyện và góp ý. Bạn chọn cách liên lạc thuận tiện nhất nhé.</p>
+
+        <div class="contact-grid">
+            <div class="card contact-card">
+                <div class="contact-icon">📞</div>
+                <h3>Điện thoại</h3>
+                <p>0888636024 </p>
+                <a href="tel:0888636024" class="btn btn-primary">Gọi ngay</a>
+            </div>
+            <div class="card contact-card">
+                <div class="contact-icon">✉️</div>
+                <h3>Email</h3>
+                <p>chinhim2711@gmail.com</p>
+                <a href="mailto:chinhim2711@gmail.com" class="btn btn-primary">Gửi Email</a>
+            </div>
+            <div class="card contact-card" style="background: transparent; box-shadow: none; border: none;">
+                <div class="contact-icon">🎓</div>
+                <h3>Học vấn</h3>
+                <p>Đại học Luật - ĐHQGHN<br>Lớp K70A4</p>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
